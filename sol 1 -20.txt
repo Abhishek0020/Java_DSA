@@ -1,0 +1,436 @@
+Q1: Write a Java program to reverse a string?
+java
+Copy
+public class ReverseString {
+    public static void main(String[] args) {
+        String str = "hello";
+        String reversed = "";
+        
+        // Loop through the string in reverse order and append to the new string
+        for (int i = str.length() - 1; i >= 0; i--) {
+            reversed += str.charAt(i);
+        }
+        
+        System.out.println("Reversed String: " + reversed);
+    }
+}
+Q2: Write a Java program to arrange characters in a string? Input: "ram#123" Output: "123#ram"
+java
+Copy
+public class ArrangeCharacters {
+    public static void main(String[] args) {
+        String str = "ram#123";
+        String digits = "", letters = "", special = "";
+        
+        // Loop through the string and separate digits, letters, and special characters
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c >= '0' && c <= '9') {
+                digits += c;
+            } else if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) {
+                letters += c;
+            } else {
+                special += c;
+            }
+        }
+        
+        // Concatenate digits, special characters, and letters
+        System.out.println(digits + special + letters);
+    }
+}
+Q3: Write a Java program to count words in a string?
+java
+Copy
+public class CountWords {
+    public static void main(String[] args) {
+        String str = "Hello how are you";
+        int wordCount = 1; // Start with 1 because there will always be at least one word
+        
+        // Loop through each character to count spaces, which indicates new words
+        for (int i = 0; i < str.length(); i++) {
+            if (str.charAt(i) == ' ') {
+                wordCount++;
+            }
+        }
+        
+        System.out.println("Number of words: " + wordCount);
+    }
+}
+Q4: Write a Java program to check if a string is palindrome or not?
+java
+Copy
+public class Palindrome {
+    public static void main(String[] args) {
+        String str = "madam";
+        boolean isPalindrome = true;
+        
+        // Loop through the string and check characters from both ends
+        for (int i = 0; i < str.length() / 2; i++) {
+            if (str.charAt(i) != str.charAt(str.length() - i - 1)) {
+                isPalindrome = false;
+                break;
+            }
+        }
+        
+        if (isPalindrome) {
+            System.out.println("Palindrome");
+        } else {
+            System.out.println("Not Palindrome");
+        }
+    }
+}
+Q5: Write a Java program to convert string to char array without using built-in function?
+java
+Copy
+public class StringToCharArray {
+    public static void main(String[] args) {
+        String str = "hello";
+        char[] charArray = new char[str.length()];
+        
+        // Loop through the string and manually store each character in the char array
+        for (int i = 0; i < str.length(); i++) {
+            charArray[i] = str.charAt(i);
+        }
+        
+        System.out.println(charArray);
+    }
+}
+Q6: Write a Java program to print the sum of numbers present in a string? Input: "ash123" Output: 6
+java
+Copy
+public class SumOfNumbersInString {
+    public static void main(String[] args) {
+        String str = "ash123";
+        int sum = 0;
+        
+        // Loop through the string and sum the digits
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c >= '0' && c <= '9') {
+                sum += c - '0'; // Convert char to integer
+            }
+        }
+        
+        System.out.println("Sum of numbers: " + sum);
+    }
+}
+Q7: Write a Java program to find the index value of 's' in "ash123"?
+java
+Copy
+public class FindIndex {
+    public static void main(String[] args) {
+        String str = "ash123";
+        int index = -1;
+        
+        // Loop through the string and find the index of 's'
+        for (int i = 0; i < str.length(); i++) {
+            if (str.charAt(i) == 's') {
+                index = i;
+                break;
+            }
+        }
+        
+        System.out.println("Index of 's': " + index);
+    }
+}
+Q8: Input: "AssmnAN" Output: A=2, A=3, m=1, n=1, N=1?
+java
+Copy
+public class CharacterCount {
+    public static void main(String[] args) {
+        String str = "AssmnAN";
+        
+        // Use a loop to count occurrences of each character
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            int count = 0;
+            // Count occurrences of character 'c'
+            for (int j = 0; j < str.length(); j++) {
+                if (str.charAt(j) == c) {
+                    count++;
+                }
+            }
+            System.out.println(c + "=" + count);
+        }
+    }
+}
+Q9: Input: "Ramana" Output: "R@m@n@"
+java
+Copy
+public class ReplaceWithSymbol {
+    public static void main(String[] args) {
+        String str = "Ramana";
+        String result = "";
+        
+        // Loop through the string and replace vowels with '@'
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c == 'a' || c == 'A' || c == 'e' || c == 'E' || c == 'i' || c == 'I' || c == 'o' || c == 'O' || c == 'u' || c == 'U') {
+                result += '@';
+            } else {
+                result += c;
+            }
+        }
+        
+        System.out.println(result);
+    }
+}
+Q10: Write a Java program to count vowel characters in a string?
+java
+Copy
+public class CountVowels {
+    public static void main(String[] args) {
+        String str = "hello world";
+        int count = 0;
+        
+        // Loop through each character and check if it's a vowel
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' ||
+                c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U') {
+                count++;
+            }
+        }
+        
+        System.out.println("Vowel count: " + count);
+    }
+}
+
+
+Q11: Write a Java program to print vowel characters in a string?
+java
+Copy
+public class VowelCharacters {
+    public static void main(String[] args) {
+        String str = "hello world";
+        
+        // Loop through the string and print vowels
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' ||
+                c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U') {
+                System.out.print(c + " ");
+            }
+        }
+    }
+}
+Q12: Write a Java program to find the maximum occurrence character and its count in a string? Input: "ramana" Output: "a=3"
+java
+Copy
+public class MaxOccurrenceCharacter {
+    public static void main(String[] args) {
+        String str = "ramana";
+        int maxCount = 0;
+        char maxChar = '\0';
+        
+        // Loop through the string to find the character with the highest count
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            int count = 0;
+            
+            // Count occurrences of character 'c'
+            for (int j = 0; j < str.length(); j++) {
+                if (str.charAt(j) == c) {
+                    count++;
+                }
+            }
+            
+            // Update max character if needed
+            if (count > maxCount) {
+                maxCount = count;
+                maxChar = c;
+            }
+        }
+        
+        System.out.println(maxChar + "=" + maxCount);
+    }
+}
+Q13: Write a Java program to find the minimum occurrence character and its count in a string? Input: "ramana" Output: "r=1"
+java
+Copy
+public class MinOccurrenceCharacter {
+    public static void main(String[] args) {
+        String str = "ramana";
+        int minCount = str.length();
+        char minChar = '\0';
+        
+        // Loop through the string to find the character with the lowest count
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            int count = 0;
+            
+            // Count occurrences of character 'c'
+            for (int j = 0; j < str.length(); j++) {
+                if (str.charAt(j) == c) {
+                    count++;
+                }
+            }
+            
+            // Update min character if needed
+            if (count < minCount) {
+                minCount = count;
+                minChar = c;
+            }
+        }
+        
+        System.out.println(minChar + "=" + minCount);
+    }
+}
+Q14: Input: "helloworld" Output: "he121w2r3d"
+java
+Copy
+public class CountCharacterOccurrences {
+    public static void main(String[] args) {
+        String str = "helloworld";
+        String result = "";
+        
+        // Loop through the string and count occurrences of each character
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            int count = 1;
+            
+            // Count further occurrences of the same character
+            for (int j = i + 1; j < str.length(); j++) {
+                if (str.charAt(j) == c) {
+                    count++;
+                    str = str.substring(0, j) + str.substring(j + 1);
+                    j--;
+                }
+            }
+            
+            result += c + "" + count;
+        }
+        
+        System.out.println(result);
+    }
+}
+Q15: Input: "RaMana" Output: "rAmANA"
+java
+Copy
+public class ToggleCase {
+    public static void main(String[] args) {
+        String str = "RaMana";
+        String result = "";
+        
+        // Loop through each character and toggle case
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c >= 'A' && c <= 'Z') {
+                result += (char)(c + 32); // Convert to lowercase
+            } else if (c >= 'a' && c <= 'z') {
+                result += (char)(c - 32); // Convert to uppercase
+            } else {
+                result += c;
+            }
+        }
+        
+        System.out.println(result);
+    }
+}
+Q16: Write a Java program for initcap of string? Input: "india that is bharat" Output: "India That Is Bharat"
+java
+Copy
+public class InitCapString {
+    public static void main(String[] args) {
+        String str = "india that is bharat";
+        String result = "";
+        boolean newWord = true;
+        
+        // Loop through each character and capitalize the first letter of each word
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (newWord && c >= 'a' && c <= 'z') {
+                result += (char)(c - 32); // Convert to uppercase
+                newWord = false;
+            } else if (c == ' ') {
+                result += c;
+                newWord = true;
+            } else {
+                result += c;
+            }
+        }
+        
+        System.out.println(result);
+    }
+}
+Q17: Input: "java is very easy" Output: "avaj si yrev ysae"
+java
+Copy
+public class ReverseWords {
+    public static void main(String[] args) {
+        String str = "java is very easy";
+        String result = "";
+        String word = "";
+        
+        // Loop through each character to reverse each word
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c != ' ') {
+                word = c + word; // Reverse the current word
+            } else {
+                result += word + " ";
+                word = "";
+            }
+        }
+        result += word; // Add the last word
+        
+        System.out.println(result);
+    }
+}
+Q18: Write a Java program to print palindrome words in a string? Input: "eye level car boy" Output: "eye, level"
+java
+Copy
+public class PalindromeWords {
+    public static void main(String[] args) {
+        String str = "eye level car boy";
+        String[] words = str.split(" ");
+        String palindromeWords = "";
+        
+        // Loop through each word and check if it is a palindrome
+        for (String word : words) {
+            String reversed = "";
+            for (int i = word.length() - 1; i >= 0; i--) {
+                reversed += word.charAt(i);
+            }
+            if (word.equals(reversed)) {
+                palindromeWords += word + ", ";
+            }
+        }
+        
+        System.out.println("Palindrome words: " + palindromeWords);
+    }
+}
+Q19: Write a Java program to change uppercase to lowercase?
+java
+Copy
+public class ToLowercase {
+    public static void main(String[] args) {
+        String str = "HELLO World!";
+        String result = "";
+        
+        // Loop through each character and convert to lowercase if it's uppercase
+        for (int i = 0; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (c >= 'A' && c <= 'Z') {
+                result += (char)(c + 32); // Convert to lowercase
+            } else {
+                result += c;
+            }
+        }
+        
+        System.out.println(result);
+    }
+}
+Q20: Input: "Ramana" Output: "R", "Ra", "Ram", "Rama", "Raman", "Ramana"
+java
+Copy
+public class Substrings {
+    public static void main(String[] args) {
+        String str = "Ramana";
+        
+        // Loop through the string and print substrings
+        for (int i = 1; i <= str.length(); i++) {
+            System.out.println(str.substring(0, i));
+        }
+    }
+}

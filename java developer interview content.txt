@@ -1,0 +1,152 @@
+As a Java developer (fresher or experienced), you can expect questions in the following categories during interviews. Here's a breakdown with examples to help you prepare effectively:
+
+🔹 1. Core Java Concepts
+Goal: Test your understanding of Java basics, OOP, and syntax.
+
+✅ Common Questions:
+
+What are the main features of Java?
+
+Difference between == and .equals()?
+
+What is the difference between abstract class and interface?
+
+What is method overloading and overriding?
+
+Explain access modifiers: private, protected, public.
+
+✅ Must-Know Topics:
+
+Data types and variables
+
+Control statements (if, for, switch, etc.)
+
+Exception handling (try-catch, throws)
+
+OOP: Inheritance, Polymorphism, Encapsulation, Abstraction
+
+Constructors and this keyword
+
+Static vs instance methods
+
+Final keyword (final class, final variable, etc.)
+
+🔹 2. Java Collections Framework
+Goal: Assess your knowledge of data structures in Java.
+
+✅ Questions:
+
+Difference between ArrayList and LinkedList?
+
+How does HashMap work internally?
+
+What is the difference between HashMap, TreeMap, and LinkedHashMap?
+
+When do you use Set vs List?
+
+✅ Key Interfaces & Classes:
+
+List, Set, Map, Queue
+
+ArrayList, LinkedList, HashSet, TreeSet
+
+HashMap, TreeMap, LinkedHashMap
+
+🔹 3. Multithreading & Concurrency
+Goal: Check your understanding of parallelism in Java.
+
+✅ Common Questions:
+
+Difference between Thread and Runnable?
+
+What is synchronized keyword?
+
+What is a deadlock?
+
+How to create and start a thread?
+
+Executor framework and thread pool
+
+🔹 4. Java 8+ Features
+Most companies now expect basic knowledge of Java 8 features.
+
+✅ Topics:
+
+Lambda expressions
+
+Streams API
+
+Functional interfaces
+
+Optional class
+
+Method references
+
+default and static methods in interfaces
+
+🔹 5. Data Structures & Algorithms (DSA)
+Goal: Problem-solving ability in Java.
+
+✅ Typical Problems:
+
+Reverse a string/array
+
+Check palindrome
+
+Find duplicate elements
+
+Sort using custom comparator
+
+Merge two sorted arrays
+
+Stack/Queue/LinkedList implementation
+
+Basic LeetCode-level logic questions
+
+🔹 6. SQL + JDBC
+Goal: Database operations using Java.
+
+✅ Questions:
+
+Basic SQL queries: SELECT, JOIN, GROUP BY, etc.
+
+How to connect Java with a database using JDBC?
+
+Steps in executing a query using Statement or PreparedStatement
+
+Error handling with JDBC
+
+🔹 7. Spring / Spring Boot (for full-stack or backend roles)
+✅ Topics:
+
+What is Spring Boot?
+
+Dependency Injection (DI)
+
+REST API with Spring
+
+Annotations: @Autowired, @RestController, @RequestMapping, @Service
+
+Creating CRUD APIs with Spring Boot
+
+🔹 8. Behavioral / HR Questions
+Tell me about yourself.
+
+Why do you want to join this company?
+
+Describe a project you’ve worked on.
+
+How do you handle deadlines?
+
+Do you work better in a team or alone?
+
+🔍 Want to Practice?
+If you’d like, I can give you:
+
+Mock interview questions
+
+Coding practice problems
+
+Mini-project ideas for Java
+
+Help writing your Java resume

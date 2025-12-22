@@ -1,0 +1,149 @@
+For a Java Full Stack Developer role, interviewers assess your end-to-end development skills, meaning backend (Java, Spring Boot), frontend (HTML/CSS/JS, React/Angular), database (SQL), APIs, and deployment basics.
+
+Here’s a detailed list of question types you should expect:
+
+✅ 1. Core Java Questions
+They’ll test your fundamental understanding of Java and OOP principles.
+
+Examples:
+
+What is the difference between == and .equals()?
+
+What are the principles of OOP in Java?
+
+What is the difference between ArrayList and LinkedList?
+
+Explain the final, static, and this keywords.
+
+What is exception handling? How do try-catch-finally blocks work?
+
+✅ 2. Java 8+ Features
+You should know functional programming and newer APIs.
+
+Examples:
+
+What is a lambda expression? Give an example.
+
+How does the Streams API work?
+
+What are functional interfaces?
+
+What is Optional in Java?
+
+Differences between map() and flatMap() in streams?
+
+✅ 3. Spring / Spring Boot (Backend Frameworks)
+This is a core part of full-stack Java interviews.
+
+Examples:
+
+What is Dependency Injection? How is it implemented in Spring?
+
+Explain the Spring Bean lifecycle.
+
+What is the use of @RestController, @Service, @Autowired, @RequestMapping?
+
+How do you create a REST API in Spring Boot?
+
+What is the difference between @Component, @Repository, and @Service?
+
+How does Spring Boot auto-configuration work?
+
+What is the use of application.properties or application.yml?
+
+✅ 4. RESTful API & Web Services
+You’ll often be asked how you build and consume APIs.
+
+Examples:
+
+What is a REST API?
+
+What HTTP methods do you use for CRUD operations?
+
+What are status codes like 200, 404, 500, etc.?
+
+How do you send data from frontend to backend?
+
+How do you test your REST APIs (Postman, Swagger)?
+
+✅ 5. Frontend Technologies (HTML, CSS, JavaScript, React/Angular)
+Basic to intermediate knowledge of frontend is expected.
+
+Examples:
+
+Difference between id and class in HTML?
+
+What are semantic tags in HTML?
+
+What is the box model in CSS?
+
+Explain event bubbling in JavaScript.
+
+What is the difference between == and === in JavaScript?
+
+In React: What are props and state?
+
+What is the virtual DOM?
+
+How do you handle API calls in React/Angular?
+
+✅ 6. Database (SQL or NoSQL)
+You should know how to work with relational databases like MySQL/PostgreSQL or NoSQL like MongoDB.
+
+Examples:
+
+Write a SQL query to get the second highest salary.
+
+What is the difference between INNER JOIN and LEFT JOIN?
+
+How do you use JDBC in Java?
+
+What are ACID properties?
+
+How to write a SELECT, INSERT, and UPDATE statement?
+
+✅ 7. Tools and Build Systems
+You should know basic tools used in real-world Java projects.
+
+Examples:
+
+What is Maven or Gradle? Why is it used?
+
+How does your project get packaged and built?
+
+What is a .jar vs .war file?
+
+What is Git, and how do you use it?
+
+Explain branching and merging in Git.
+
+✅ 8. Deployment and DevOps Basics (Optional but Preferred)
+Examples:
+
+How do you deploy a Spring Boot app?
+
+What is Docker? Have you used it?
+
+What is CI/CD?
+
+How do you monitor your app after deployment?
+
+✅ 9. Mini Project or Assignment
+You may be asked to:
+
+Build a CRUD app with Java + Spring Boot + React
+
+Design a RESTful service and test it
+
+Fix a bug or optimize a SQL query
+
+Create a UI page that consumes a backend API
+
+✅ 10. Behavioral & HR Questions
+Tell me about yourself.
+
+Walk me through one of your full stack projects.
+
+How do you handle bugs or deadlines?
+
+Are you more comfortable with frontend or backend?

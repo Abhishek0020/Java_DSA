@@ -1,0 +1,73 @@
+Part 1: Custom 30-Day Daily Plan (Java Developer Fresher)
+You’ll work around 6–8 hours/day, broken into Java learning, project building, job applications, and interviews.
+
+🔥 Week 1: Core Java + Resume + LinkedIn
+Day	Tasks
+1	OOPs (Classes, Objects, Inheritance, Polymorphism), start resume
+2	Encapsulation, Abstraction, Constructors, finalize resume
+3	Collection Framework – List, Set, Map
+4	Iterators, Sorting, Comparator, Comparable
+5	Exception Handling, File Handling
+6	JDBC (connect Java with PostgreSQL/MySQL)
+7	LinkedIn profile update + GitHub setup + Resume upload to portals
+
+🚀 Week 2: Projects + Job Applications
+Day	Tasks
+8	Start Employee Management System (EMS) – design + DB schema
+9	EMS – Add employee (JDBC + Console Menu)
+10	EMS – View, Update, Delete employee features
+11	Push EMS to GitHub + Write README.md
+12	Start Student Result System
+13	Finish Result System + Push to GitHub
+14	Apply to 30 jobs (LinkedIn, Naukri, Internshala, Cutshort) + track in Excel sheet
+
+⚙️ Week 3: DSA Practice + Mock Interviews
+Day	Tasks
+15	Array problems (easy-medium), revisit OOPs
+16	String problems, mock "Tell me about yourself"
+17	HashMap/Set problems + Collections interview Qs
+18	Stack/Queue + SQL Queries (SELECT, JOIN, WHERE)
+19	Practice project explanation (EMS + Student Result System)
+20	Mock Interview with friend/online
+21	Apply 30 more jobs, message HRs on LinkedIn
+
+🎯 Week 4: Interviews + Follow-ups
+Day	Tasks
+22	System Design Basics (what is MVC, layered architecture)
+23	Revise Java + JDBC + Collections + SQL
+24	DSA revision (Array/String/Map)
+25	Take an online interview (Pramp / InterviewBuddy)
+26	Fix LinkedIn + Resume keywords based on job trends
+27	Final resume tweaks + Apply 30 more jobs
+28–30	Appear in interviews, follow-up messages, daily apply & practice answers
+
+✅ Part 2: Projects You Should Build
+Push these to GitHub with README.md files and screenshots.
+
+1. Employee Management System (Java + JDBC + PostgreSQL)
+Menu:
+
+Add employee
+
+View employee
+
+Update employee
+
+Delete employee
+
+Concepts used:
+
+OOPs, JDBC, SQL, Exception Handling
+
+Can be extended with GUI (Swing/JavaFX) later
+
+2. Student Result Management System
+Menu:
+
+Add student + marks
+
+Calculate average/percentage
+
+Display grade
+
+Use console menu and JDBC

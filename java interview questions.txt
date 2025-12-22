@@ -1,0 +1,132 @@
+1.  What is java ? What it is ? developed by whom ?
+2.  What is oops ?
+4.  What is the need of oops ?
+5.  Advantages of object oriented language over procedure oriented language ?
+6.  Why the name java? What is the previous name of this programming language ?
+7.  What is token? (Identifiers, Keywords, DataTypes, Operators)?
+8.  What are methods ?
+9.  What are the catagories of methods ?
+10.  What are the features of oops ?
+11. What are objects ?
+12. What are classes ?
+13. What are the types of variables in oopsb ?
+14. Explain static and non-static ?
+15. Can we have more than one reference for an object ?
+16. Can we have more than one reference pointing to more than one object ?
+17. What is annonymous object or abandon objects ?
+18. Explain JVM ?
+19. Explain JDK ?
+20. Explain JRE ?
+21. What is byte code ?
+22. What is native code ?
+23. Who are Platform Dependent and who are Platform Independent ?
+24. What is recursionb?
+25. In which memory is JVM executing ?
+26. In which memory does main method executing ?
+27. Objects are created in which memory ?
+28. Explain method overloadingb?
+29. Explain constructor ?
+30. What is default constructor ?
+31. What are the types of constructorb ?
+32. Explain this keyword ?
+33. Explain constructor overloading ?
+34. Explain this() ?
+35. Explain copy constructor ?
+36. Can we have class name as datatypes ?
+37. Why Java is not completely object-oriented Language ?
+38. What is Association ?
+39. What is Aggregation and Composition ?
+40. What is Inheritance ?
+41. What are the types of Inheritance ?
+42. What are the advantages of Inheritance ?
+43. What is method overriding?
+44. Can we Override static, private and final methods ?If not why ?
+45. What are co-variant and contra-variant return typesb ?
+46. Which is the supermost class of all the classes in java hierarchy ?name the supermost class method?
+47. What are the methods of Object class ?
+48. List the final methods of Object class ?
+49. Overriding is used for ?
+50. Overridding is binded at compile-time or run-time ? 
+51. What are Annotations ?
+52. Which class objects should be created in Inheritance ?
+53. Can we create classes without Inheritance in java ?
+54. What are Access modifiers ?
+55. List the access modifiers and their tasks ?
+56. What is a private constructor ?
+57. Can i access private data member using objects of the same class ?
+58. What is factory method ?
+59. Explain super keyword ?
+60. Explain super() ?
+61. Difference between this/this() and super/super() ?
+62. What is upcasting and downcasting ?
+63. Difference between upcasting and downcasting ?
+64. Why upcasting is required ?
+65. What is Data Encapsulation ?
+66. What is Data Abstraction ?
+67. What is Recursion ?
+68. What are the advantages of recursion ?
+69. What are getter/accessor and setter/mutator ?
+70. What is SingleTon class ?
+71. What are the steps to create singleton class ?
+72. What is Abstract class ?
+73. What is Abstract method ?
+74. What is Concrete class ?
+75. Can we create objects of abstract class ?
+76. Can we have constructors in abstract class ?
+77. Can we have static methods in abstract class ?
+78. Can we have static and non - static data members in abstract class ?
+79. Can we have final methods and private methods in abstract class ?
+80. Why multiple inheritance cannot be achieved through classes in java ?
+81. What is diamond problem ?
+82. What is Early Binding and Late Binding ?
+83. What is Polymorphism ?
+84. What is tight coupling and loose coupling ?
+85. What is an interface ?
+86. Can we have constructors in interface? Why ?
+87. Can we have non static data members in interface ?
+88. Can we have blocks in interface ?
+89. Explain extends and implements keyword ?
+90. Can a interface be extended by another interface ?
+91. What is Functional Interface ?
+92. What is Marker Interface ?
+93. Explain Java8 interface concrete methods ?
+94. What is package ? how to create it ? When to use import keyword ?
+95. How many times static blocks gets executed and when ?
+96. How many times non-static blocks gets executed and when ?
+97. Explain varargs ?
+98. What is the first statement in a constructor ?
+99.what are thread?type of thread?explain each?
+100.what is exception handling?type of exception handling?explain it properly?
+101.what is file handling?explain?use?
+102.inner class?and its type?why use?
+103.collection framework?Explain?why use?
+104.what is Generice?advantage of generics?
+
+
+
+
+
+---------------------------------Important----------------------------
+
+diff b/w Array and Collection
+diff b/w list and set
+diff b/w arraylist and linkedlist
+vector?
+diff b/w stack and queue?
+explain enqueue and dequeue
+
+diff b/w queue and dequeue
+diff b/w iterator and listIterator
+hashset vs linkedhashset
+hashMap vs linkedHashmap
+tree vs treemap
+
+
+--------------------------------------DSA-------------------------------------
+linear
+ArrayList and its operations
+linkedlistand its operations
+stack,operations -stack using array,arraylist,linkedlist 
+queue,operations-queue using array,arraylist,linkedlist
+
+
