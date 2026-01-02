@@ -1,0 +1,272 @@
+Java System Design Syllabus
+1. Introduction to System Design
+
+What is System Design?
+
+Types of system design:
+
+Low-Level Design (LLD) → Class, Object, and Module-level
+
+High-Level Design (HLD) → Architecture, Components, Databases
+
+Monolithic vs Microservices architecture
+
+Functional vs Non-functional requirements
+
+Scalability, availability, reliability, latency
+
+2. Core Java Refresher (for System Design)
+
+OOP principles and design thinking
+
+Interfaces, abstract classes, inheritance
+
+Exception handling and Java memory model
+
+Collections Framework (List, Map, Queue, Set)
+
+Generics and Streams API
+
+Multithreading and Concurrency in Java
+
+Design for immutability, thread-safety, and performance
+
+3. Object-Oriented Design (LLD)
+🔹 Object-Oriented Design Principles
+
+SOLID Principles
+
+DRY, KISS, YAGNI principles
+
+Coupling and Cohesion
+
+UML Diagrams (Class, Sequence, Use-case)
+
+🔹 Design Patterns (Java Implementation)
+
+Creational: Singleton, Factory, Abstract Factory, Builder, Prototype
+
+Structural: Adapter, Decorator, Composite, Proxy, Facade
+
+Behavioral: Observer, Strategy, Command, State, Iterator, Chain of Responsibility
+
+Best practices for reusable, scalable design
+
+🔹 LLD Case Studies (Hands-on)
+
+Design a Parking Lot system
+
+Design a Library Management system
+
+Design an ATM system
+
+Design a Hotel Booking or Elevator system
+
+Design a Snake and Ladder / Chess Game (OOP-based)
+
+4. High-Level Design (HLD)
+🔹 System Architecture Basics
+
+Components of large-scale systems
+
+Client–server architecture
+
+API design and versioning
+
+Load balancers and reverse proxies
+
+Caching and database scaling
+
+Service-oriented vs microservices architecture
+
+🔹 Communication
+
+REST APIs vs RPC vs GraphQL
+
+JSON vs Protocol Buffers
+
+Message queues (Kafka, RabbitMQ)
+
+Event-driven architecture
+
+5. Databases and Storage Systems
+
+SQL vs NoSQL databases
+
+Database normalization and denormalization
+
+Indexing, sharding, and partitioning
+
+Replication and consistency
+
+Caching strategies (Redis, Memcached)
+
+Data modeling and schema design
+
+CAP theorem and PACELC theorem
+
+6. Scalability and Distributed Systems
+
+Vertical vs horizontal scaling
+
+Load balancing (Round Robin, Consistent Hashing)
+
+Distributed caching
+
+Leader election, consensus algorithms (Paxos, Raft)
+
+Distributed transactions and eventual consistency
+
+Fault tolerance and redundancy
+
+Monitoring and observability (Prometheus, Grafana, ELK)
+
+7. Concurrency and Multithreading in Java
+
+Java Thread model and Thread pools
+
+Executor Framework and Callable/Future
+
+Concurrency utilities (java.util.concurrent)
+
+Locks, Semaphores, and Blocking Queues
+
+Thread safety and synchronization
+
+Designing concurrent data structures
+
+Producer-consumer problem
+
+Deadlocks, starvation, livelocks
+
+8. Microservices Architecture (with Java)
+
+Introduction to Microservices
+
+Spring Boot & Spring Cloud fundamentals
+
+RESTful service creation and communication
+
+Service discovery (Eureka, Consul)
+
+API Gateway (Zuul, Spring Cloud Gateway)
+
+Circuit breaker patterns (Resilience4J, Hystrix)
+
+Configuration management (Spring Config Server)
+
+Distributed tracing and logging (Zipkin, Sleuth)
+
+9. Caching and Message Queues
+
+Caching layers (client-side, server-side, CDN)
+
+Redis / Memcached integration in Java
+
+Cache invalidation strategies (LRU, LFU, TTL)
+
+Message queues:
+
+Kafka architecture and Java integration
+
+RabbitMQ, ActiveMQ basics
+
+Pub/Sub design
+
+10. System Design Patterns & Principles
+
+Load balancing and rate limiting
+
+Database sharding and replication
+
+Leader-follower and master-slave patterns
+
+CQRS and Event Sourcing
+
+API Gateway pattern
+
+Saga pattern for distributed transactions
+
+Strangler Fig pattern for system migration
+
+11. Design Case Studies (HLD Projects)
+
+Design Netflix / YouTube (video streaming)
+
+Design Twitter / Facebook feed system
+
+Design Uber / Ola (real-time tracking + dispatch)
+
+Design WhatsApp / Chat app (messaging + delivery)
+
+Design Instagram (image sharing + caching)
+
+Design URL Shortener (TinyURL)
+
+Design an E-commerce system (Amazon-like)
+
+12. System Design Evaluation Metrics
+
+Latency, throughput, and QPS
+
+Availability (SLA, SLO, SLI)
+
+Load testing and performance tuning
+
+Fault tolerance and recovery
+
+Data consistency and durability
+
+13. DevOps and Deployment Concepts
+
+Continuous Integration / Continuous Deployment (CI/CD)
+
+Docker basics and containerization
+
+Kubernetes orchestration
+
+Monitoring and alerting
+
+Logging (ELK stack, Fluentd)
+
+Cloud services (AWS, GCP, Azure) overview
+
+14. Capstone Project (Practical)
+
+Develop and deploy a scalable Java-based microservice system, such as:
+
+Distributed E-commerce backend
+
+Real-time chat service using WebSockets and Kafka
+
+Social media feed service
+
+URL shortener with caching and load balancing
+
+Include:
+
+API design documentation
+
+Architecture diagram (HLD + LLD)
+
+Database schema
+
+Unit + Integration tests
+
+15. Interview Preparation & Resources
+
+Common System Design interview patterns
+
+Estimation and capacity planning
+
+Designing for scalability and reliability
+
+Mock interviews and whiteboard practice
+
+Recommended resources:
+
+System Design Interview by Alex Xu
+
+Designing Data-Intensive Applications by Martin Kleppmann
+
+LeetCode, Grokking System Design, Educative.io

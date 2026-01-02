@@ -1,0 +1,186 @@
+Core Java Syllabus
+1. Introduction to Java
+
+Features of Java
+
+History and evolution of Java
+
+JDK, JRE, and JVM
+
+Java program structure
+
+Compiling and running a Java program
+
+Difference between C++, Python, and Java
+
+2. Data Types, Variables, and Operators
+
+Primitive and non-primitive data types
+
+Variables and constants
+
+Type casting and type conversion
+
+Operators:
+
+Arithmetic, Relational, Logical, Bitwise
+
+Assignment, Increment/Decrement
+
+Ternary and instanceof
+
+3. Control Flow Statements
+
+Conditional statements: if, if-else, switch
+
+Looping statements: for, while, do-while
+
+Jump statements: break, continue, return
+
+4. Arrays and Strings
+
+One-dimensional and multi-dimensional arrays
+
+Array manipulation
+
+String handling: String, StringBuffer, StringBuilder
+
+String methods and immutability
+
+5. Object-Oriented Programming (OOPs)
+
+Classes and Objects
+
+Methods and constructors
+
+this and super keyword
+
+Static members
+
+Access modifiers
+
+Encapsulation
+
+Inheritance and method overriding
+
+Polymorphism (compile-time and runtime)
+
+Abstract classes and interfaces
+
+6. Packages and Access Modifiers
+
+Creating and importing packages
+
+java.lang, java.util, java.io overview
+
+Access specifiers: public, private, protected, default
+
+7. Exception Handling
+
+Types of exceptions
+
+Try, catch, finally
+
+Throw and throws
+
+Custom exceptions
+
+Exception hierarchy
+
+8. Java Input/Output (I/O)
+
+Byte and Character streams
+
+File handling using FileInputStream, FileOutputStream, FileReader, FileWriter
+
+Buffered streams
+
+Serialization and Deserialization
+
+9. Collections Framework
+
+Overview of the Collections API
+
+Interfaces: List, Set, Queue, Map
+
+Classes: ArrayList, LinkedList, HashSet, TreeSet, HashMap, TreeMap
+
+Iterators and for-each loop
+
+Generics in Collections
+
+10. Multithreading
+
+Thread creation: extending Thread / implementing Runnable
+
+Thread lifecycle
+
+Thread methods: start(), sleep(), join(), yield()
+
+Synchronization and inter-thread communication
+
+Thread priorities
+
+11. Java 8 and Later Features
+
+Lambda expressions
+
+Functional interfaces
+
+Stream API
+
+Default and static methods in interfaces
+
+Optional class
+
+Date and Time API (java.time package)
+
+12. Inner Classes and Anonymous Classes
+
+Member inner class
+
+Static nested class
+
+Local inner class
+
+Anonymous inner class
+
+13. Wrapper Classes and Autoboxing
+
+Primitive wrappers (Integer, Double, etc.)
+
+Autoboxing and unboxing
+
+14. Enumerations and Annotations
+
+Enum basics
+
+Custom annotations and built-in annotations (@Override, @Deprecated, etc.)
+
+15. JDBC (Java Database Connectivity)
+
+JDBC architecture
+
+Steps to connect to a database
+
+Executing SQL queries (Statement, PreparedStatement, ResultSet)
+
+Handling transactions
+
+16. Basic Java Memory Management
+
+Stack vs Heap
+
+Garbage collection
+
+finalize() method
+
+17. Java Best Practices
+
+Coding conventions
+
+Use of constants and naming standards
+
+Exception and resource handling
+
+Code optimization basics

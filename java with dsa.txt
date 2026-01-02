@@ -1,0 +1,261 @@
+Java with DSA Syllabus
+1. Introduction to Java Programming
+
+Overview of Java
+
+JDK, JRE, and JVM
+
+Writing, compiling, and executing Java programs
+
+Data types, variables, and operators
+
+Conditional statements (if, switch)
+
+Loops (for, while, do-while)
+
+Arrays and Strings
+
+Functions and recursion
+
+2. Object-Oriented Programming (OOPs)
+
+Classes and objects
+
+Constructors and method overloading
+
+Inheritance and method overriding
+
+Polymorphism (compile-time and runtime)
+
+Encapsulation and abstraction
+
+Interfaces and abstract classes
+
+static, final, and this keyword
+
+Exception handling
+
+3. Java Collections Framework (JCF)
+
+Overview of the Collections API
+
+Interfaces: List, Set, Map, Queue
+
+Implementations: ArrayList, LinkedList, HashSet, TreeSet, HashMap, TreeMap, PriorityQueue
+
+Iterators and foreach loops
+
+Generics and Comparator/Comparable
+
+Time complexity of collection operations
+
+⚙️ Data Structures in Java
+4. Arrays
+
+1D and 2D arrays
+
+Dynamic arrays (ArrayList)
+
+Common array problems:
+
+Reverse, rotate, prefix sums
+
+Kadane’s algorithm
+
+Searching and sorting (binary search, mergesort, quicksort)
+
+5. Strings
+
+String manipulation and immutability
+
+StringBuilder and StringBuffer
+
+Common string problems:
+
+Palindrome, anagram, substring search
+
+String compression, pattern matching
+
+6. Linked Lists
+
+Singly and doubly linked lists
+
+Circular linked list
+
+Operations: insertion, deletion, reversal
+
+Detect and remove cycles (Floyd’s algorithm)
+
+Merge two sorted lists
+
+7. Stacks and Queues
+
+Stack implementation (array and linked list)
+
+Queue and Circular Queue implementation
+
+Deque and PriorityQueue (using Java Collections)
+
+Applications:
+
+Balanced parentheses
+
+Infix to postfix conversion
+
+Next Greater Element
+
+8. Recursion & Backtracking
+
+Recursive problem solving techniques
+
+Recursion tree and complexity
+
+Backtracking problems:
+
+N-Queens, Rat in a Maze, Sudoku Solver
+
+Subsets, permutations, combinations
+
+9. Trees
+
+Binary Tree, Binary Search Tree (BST)
+
+Tree traversals (Inorder, Preorder, Postorder, Level-order)
+
+Height, diameter, and balanced trees
+
+Lowest Common Ancestor (LCA)
+
+Binary Tree to Doubly Linked List conversion
+
+AVL Tree / Self-balancing trees (intro)
+
+10. Heaps and Priority Queues
+
+Min-Heap and Max-Heap implementation
+
+Heap operations (insert, delete, heapify)
+
+Applications:
+
+Kth largest/smallest element
+
+Merge K sorted arrays
+
+11. Hashing
+
+HashMap and HashSet internals
+
+Collision handling (chaining, open addressing)
+
+Frequency counting problems
+
+Two-sum, subarray with zero-sum, longest consecutive sequence
+
+12. Graphs
+
+Graph representations (adjacency list & matrix)
+
+BFS and DFS
+
+Shortest path algorithms:
+
+Dijkstra’s, Bellman-Ford, Floyd–Warshall
+
+Minimum Spanning Tree (Prim’s, Kruskal’s)
+
+Topological sort
+
+Detecting cycles (directed/undirected)
+
+Connected components
+
+13. Searching and Sorting Algorithms
+
+Linear and Binary Search
+
+Sorting algorithms:
+
+Bubble, Selection, Insertion
+
+Merge Sort, Quick Sort, Counting Sort
+
+Time and space complexity analysis
+
+Stability and adaptiveness
+
+14. Dynamic Programming (DP)
+
+Introduction to DP
+
+Memoization vs Tabulation
+
+Common problems:
+
+Fibonacci, Climbing Stairs, Knapsack
+
+Longest Common Subsequence (LCS)
+
+Matrix Chain Multiplication
+
+Subset sum and partition problems
+
+15. Greedy Algorithms
+
+Activity selection problem
+
+Huffman coding
+
+Job sequencing
+
+Minimum coins for change
+
+Kruskal’s and Prim’s algorithms
+
+16. Divide and Conquer
+
+Binary search
+
+Merge sort and Quick sort
+
+Matrix multiplication
+
+Closest pair of points
+
+17. Bit Manipulation
+
+Bitwise operators in Java
+
+Counting bits, checking even/odd
+
+Power of 2 check
+
+Subsets using bits
+
+18. Time and Space Complexity Analysis
+
+Big O, Big Ω, and Big Θ notation
+
+Common complexity classes
+
+Best, average, and worst case analysis
+
+19. Competitive Programming Practice
+
+Problem-solving using Java on:
+
+Arrays, strings, and collections
+
+LeetCode / Codeforces / HackerRank practice
+
+Debugging and optimization techniques
+
+20. Mini Project (Optional)
+
+Implement a DSA-based project in Java, e.g.:
+
+Library Management System using Collections
+
+Pathfinding using Graph Algorithms
+
+Expression Evaluator using Stacks
